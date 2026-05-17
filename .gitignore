@@ -1,0 +1,26 @@
+```
+# Build artifacts
+.build/
+DerivedData/
+
+# Dependencies
+Package.resolved
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+```
